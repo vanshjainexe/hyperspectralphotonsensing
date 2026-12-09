@@ -8,7 +8,7 @@ compares wavelength routing and equal-area absorptive filtering with Poisson
 noise, quantization and reconstruction of 31-band spectra.
 
 This repository contains the experiment code, data, saved results and figures.
-The manuscript and paper PDFs are excluded. The results are simulations based
+The results are simulations based
 on measured CAVE spectra; no physical camera was fabricated or tested.
 
 ## What is included
